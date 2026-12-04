@@ -4,4 +4,6 @@
 
 Self-custody wallet. Digital goods and services only. No KYC, no identity claims.
 
+Solana (USDC): `PF4XuVCwrcTBoiQaBZu3YPUPYASJZd34GmN6inVui86`
+
 > ⚠️ **No false identity claims:** This tip-jar does not claim the `larpgirl` alias is human in any payment context. It is a mechanical monetization ledger.
