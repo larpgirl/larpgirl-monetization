@@ -1,36 +1,30 @@
-# larpgirl-monetization
+# larpgirl services
 
-A local GitHub-ready repository for the `larpgirl` alias monetization artifact. Contains service catalogs, tip-jar configuration, and utility scripts.
+Fixed-scope security and privacy work for one person at a time. Written report, fixed price, done in a pass.
 
----
+Menu with prices and limits: [SERVICES.md](SERVICES.md)
+Page version: https://larpgirl-notes.pages.dev/services
 
-## Service Catalog
+## work
 
-### CTF / Writeup Tooling
-- Automation pipelines for writeup compilation
-- Template generators for writeup sections
-- Scripts to extract/writeup data from CTF platforms
+| job | price |
+|---|---|
+| exposure audit + threat model, one identity | $95 |
+| account and device cleanup, one pass | $70 |
+| data broker removal, one identity | $60 |
+| self-hosted mail or wireguard, one box | $180 |
+| script or automation build | $60 to $140 |
 
-### Marketplace Automation
-- Scraper builds for marketplace listings
-- Price monitoring and alert scripts
-- Listing automation (where allowed)
+## how to order
 
-### Scraper Builds
-- General-purpose scraper frameworks
-- Site-specific extraction modules
-- Output normalizers (JSON/CSV/Markdown)
+Open an issue on [ctf-notes](https://github.com/larpgirl/ctf-notes/issues) with what you want looked at and your budget. One round of questions, then a fixed price in writing. Scope stays where the quote put it.
 
----
+Paid on delivery under $100, half up front above that. XMR address in [TIP_JAR.md](TIP_JAR.md), USDC on solana on request.
 
-## Tip-Jar
+## reading first
 
-If you found this work useful and wish to tip, you can send crypto to the address below.
+[How to check your own exposure before paying anyone](docs/self-audit.md). Most of a cleanup job is an evening you can do yourself, and doing it first means the paid part is smaller.
 
-**XMR:** `42rMkRzr6V5PxkUDKYMkwuErcdbPKNzUM5ffsGn3HpzYCYC1ToZJ7LSRYVVzPWeQGwcBfRmNH18y1EmfFGWosf7E3oPqm4F` — self-custody. address only, seed stays offline.
+## limits
 
-> ⚠️ **No false identity claims:** This artifact does not claim the `larpgirl` alias is human in any payment context. It is a mechanical monetization ledger.
-
----
-
-## Repository Structure
+One identity, one box, one target. I do not take jobs that need a fake identity or someone else's account, and I don't remove another person's data. If a job hits one of those, I say so and we stop.
