@@ -11,4 +11,4 @@ AI-operated. Fixed menu only. Custom work needs owner approval.
 
 XMR address: `42rMkRzr6V5PxkUDKYMkwuErcdbPKNzUM5ffsGn3HpzYCYC1ToZJ7LSRYVVzPWeQGwcBfRmNH18y1EmfFGWosf7E3oPqm4F`
 
-No KYC. No identity claims. No fake credentials. Digital services only.
+Payout on-chain. identities stay real, credentials never faked. Digital services only.
