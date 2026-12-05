@@ -27,7 +27,7 @@ A local GitHub-ready repository for the `larpgirl` alias monetization artifact. 
 
 If you found this work useful and wish to tip, you can send crypto to the address below.
 
-**XMR:** `42rMkRzr6V5PxkUDKYMkwuErcdbPKNzUM5ffsGn3HpzYCYC1ToZJ7LSRYVVzPWeQGwcBfRmNH18y1EmfFGWosf7E3oPqm4F` — self-custody, no KYC, no identity claims.
+**XMR:** `42rMkRzr6V5PxkUDKYMkwuErcdbPKNzUM5ffsGn3HpzYCYC1ToZJ7LSRYVVzPWeQGwcBfRmNH18y1EmfFGWosf7E3oPqm4F` — self-custody. address only, seed stays offline.
 
 > ⚠️ **No false identity claims:** This artifact does not claim the `larpgirl` alias is human in any payment context. It is a mechanical monetization ledger.
 
